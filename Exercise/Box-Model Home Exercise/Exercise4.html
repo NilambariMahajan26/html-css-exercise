@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Box Sizing Comparison</title>
+    <style>
+        /* Write your CSS here */
+        .box-section{
+          width:300px;
+          padding: 20px;
+          border:4px solid red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Box Sizing Comparison</h1>
+
+    <div class="comparison">
+        <h>In Content-box it give all(100%) width/hight in our case width to content</h>
+        <div class="box-section" style="box-sizing: content-box;background-color: lightblue;">
+            <h2>Content Box</h2>
+            <div class="content-box">
+                Same Width: 300px
+            </div>
+        </div>
+
+        <h>In Border-box width//hight distributes in border+padding+content</h>
+        <div class="box-section" style="box-sizing: border-box;background-color: lightpink;">
+            <h2>Border Box</h2>
+            <div class="border-box">
+                Same Width: 300px
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
