@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Profile Card</title>
+
+    <!-- Add viewport meta tag here -->
+
+    <mata name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            padding: 30px;
+        }
+
+
+        .profile-card {
+            width: 450px;
+            margin: auto;
+            padding: 30px;
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+         @media(min-width:600px){
+          .profile-card{
+            width:60%;
+            border: 2px solid rgb(230, 81, 81);
+            border-radius: 0px;
+            /* h2{
+                font-size: 90px;
+                   color: red;
+            } */
+          }
+
+          .profile-card h2 {
+            font-size: 90px;
+            color: green;
+          }
+        }
+
+         @media(max-width:599px){
+          .profile-card{
+            width:100%;
+            background-color: pink;
+            padding:5px;
+            border: 2px solid black;
+            border-radius: 20px;
+          }
+
+          .profile-card h2 {
+            font-size: 20px;
+            color: red;
+            }
+        }
+
+
+
+        .profile-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        .profile-card:hover{
+          background-color: aquamarine;
+        }
+
+        .profile-card h2 {
+            font-size: 28px;
+        }
+
+        .profile-card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Write your media query here */
+
+        
+
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+
+        <img src="https://picsum.photos/200" alt="Profile">
+
+        <h2>Rahul Sharma</h2>
+
+        <h3>Frontend Developer</h3>
+
+        <p>
+            I enjoy building websites and learning new technologies.
+            I am passionate about frontend development.
+        </p>
+
+    </div>
+
+</body>
+</html>
