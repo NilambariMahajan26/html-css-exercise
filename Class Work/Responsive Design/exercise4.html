@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Buttons</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .button {
+            padding: 15px 30px;
+            margin: 15px;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+
+            /* Add transition here */
+        }
+
+        .button-1 {
+            background-color: #1565c0;
+            border:3px solid red;
+            transition: background-color 2s;
+        }
+
+        .button-2 {
+            background-color: #2e7d32;
+            font-size: 40px;
+            border:3px solid red;
+            transition: font-size  4s;
+        }
+
+        .button-3 {
+            background-color: #ef6c00;
+            border:3px solid red;
+            
+        }
+
+        .button-4:hover {
+            background-color: #8e24aa;
+            transform: translateX(-40px);
+            border:3px solid red;
+            transition: transform 3s;
+        }
+
+        /* Add different hover effects */
+        .button:hover{
+          background-color: pink;
+          transform: translateY(-40px);
+          transition: transform 3s;
+          border:3px solid green;
+        }
+
+        @media (max-width:800px){
+          .button-2{
+          font-size:20%;
+          }
+        }
+
+        @media (max-width:700px){
+          .button{
+            border-radius: 40%;
+          }
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Interactive Buttons</h1>
+
+    <button class="button button-1">Get Started</button>
+
+    <button class="button button-2">Explore</button>
+
+    <button class="button button-3">Learn More</button>
+
+    <button class="button button-4">Contact Us</button>
+
+</body>
+</html>
