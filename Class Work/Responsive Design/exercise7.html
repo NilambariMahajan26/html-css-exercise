@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Typography</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            background-color: #e3f2fd;
+
+            /* Use clamp() for padding */
+            padding:clamp(10px , 3vw, 40px);
+            text-align: center;
+        }
+
+        .hero h1 {
+            /* Use clamp() for font-size */
+            font-size:clamp(20px, 5vw, 200px );
+        }
+
+        .hero p {
+            /* Use clamp() for font-size */
+            line-height: 1.6;
+            font-size:clamp(20px, 5vw, 200px );
+        }
+
+        .hero button {
+            padding: 15px 30px;
+            font-size: 16px;
+            height: clamp(10px,50%,300px );
+        }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+
+        <h1>Welcome to My Website</h1>
+
+        <p>
+            Explore creative ideas, modern designs, and
+            amazing web experiences.
+        </p>
+
+        <button>Explore Now</button>
+
+    </section>
+
+</body>
+</html>
