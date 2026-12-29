@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Details</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .product {
+      width: 300px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product" style="">
+    <img
+      id="productImage"
+      src="https://placehold.co/300x180?text=Shoes"
+      alt="Sports Shoes"
+      data-price="2499"
+    >
+
+    <h2 id="productName">Sports Shoes</h2>
+
+    <p id="output"></p>
+
+    <button>Buy</button>
+  </div>
+
+  <script>
+    // Write your JavaScript here
+    let img=document.querySelector("#productImage");
+    console.log(img.getAttribute("src"));
+
+    console.log(img.getAttribute("alt"));
+
+    let output=document.querySelector("#output");
+    output.textContent=`Price : ${img.getAttribute("data-price")}`;
+
+    img.setAttribute("alt" , "Premium Running Shoes");
+
+    img.setAttribute("data-price","3999" );
+
+    console.log(img.getAttribute("alt"),img.getAttribute("data-price"));
+
+    img.setAttribute("img1","img1 is here");
+    console.log(img.getAttribute("img1"));
+
+    let product=document.querySelector(".product");
+    console.log(product.getAttribute("style"));
+    product.setAttribute("style", `${product.getAttribute("style")}`+"background-color: pink;");
+
+    let button1=document.querySelector("button");
+    button1.setAttribute("style" ,"height:45px; width:80px; color:white; border:none;border-radius:3px; background-color:red;" );
+
+    console.log(button1.getAttribute("style").length);
+
+    let a=button1.getAttribute("style").slice(0,(89-20));
+
+    console.log(a);
+
+    button1.setAttribute("style", `${a}`);
+    console.log(button1.getAttribute("style"));
+
+    let arr=button1.getAttribute("style").split(" ");
+    console.log(arr.length);
+
+    let sum="";
+     for(let i=0; i<arr.length; i++){
+      if(arr[i]== "width:80px;"){
+       continue;
+      }
+      sum=sum+" "+arr[i];
+     }
+
+     button1.setAttribute("style" , `${sum}`);
+     console.log(sum);
+    
+
+
+  
+  </script>
+
+</body>
+</html>
