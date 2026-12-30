@@ -64,11 +64,13 @@
 
     let product=document.querySelector(".product");
     console.log(product.getAttribute("style"));
+    //Add attribut
     product.setAttribute("style", `${product.getAttribute("style")}`+"background-color: pink;");
 
     let button1=document.querySelector("button");
     button1.setAttribute("style" ,"height:45px; width:80px; color:white; border:none;border-radius:3px; background-color:red;" );
 
+    // M1(Remove Attributes)-using slice and length
     console.log(button1.getAttribute("style").length);
 
     let a=button1.getAttribute("style").slice(0,(89-20));
@@ -78,6 +80,7 @@
     button1.setAttribute("style", `${a}`);
     console.log(button1.getAttribute("style"));
 
+    //  M2(Remove Attribute)-using split 
     let arr=button1.getAttribute("style").split(" ");
     console.log(arr.length);
 
