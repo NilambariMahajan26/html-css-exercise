@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile Card</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .profile {
+      width: 300px;
+      padding: 20px;
+      background: #eee;
+      border-radius: 10px;
+    }
+
+    .dark {
+      background: #222;
+      color: white;
+    }
+
+    .highlight {
+      border: 3px solid green;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="profileCard" class="profile">
+    <h2>John Doe</h2>
+    <p>Frontend Developer</p>
+  </div>
+
+  <script>
+    // Write your JavaScript here
+    let profileCard=document.querySelector("#profileCard");
+    console.log(profileCard.id);
+    profileCard.id="userProfile";
+    console.log(profileCard.id);
+    console.log(profileCard.className);
+    profileCard.className="profile dark";
+    let str=profileCard.className;
+    profileCard.className=`${str} highlight`
+
+    console.log(profileCard.className);
+
+
+   // profileCard.classList.add("highlight")
+    
+
+
+
+  </script>
+
+</body>
+</html>
